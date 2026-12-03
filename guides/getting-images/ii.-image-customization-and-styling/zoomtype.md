@@ -45,20 +45,12 @@ By understanding these distinctions, you can select the `zoomType` that best ali
 
 ### \&zoomType=relative
 
-<div align="center"><figure><img src="https://cdn-08.imagin.studio/getImage?&#x26;customer=img-test&#x26;make=smart&#x26;modelFamily=fortwo&#x26;modelRange=fortwo&#x26;angle=05&#x26;zoomtype=relative" alt="" width="563"><figcaption></figcaption></figure></div>
-
-<div align="center"><figure><img src="https://cdn-08.imagin.studio/getImage?&#x26;customer=img-test&#x26;make=ford&#x26;modelFamily=f-250&#x26;modelRange=f-250-super-duty&#x26;angle=05&#x26;zoomtype=relative" alt="" width="563"><figcaption></figcaption></figure></div>
+<figure><img src="https://cdn.imagin.studio/s/RyCVf85vkS9OaohB9DZ_vEZ7tUT6NSf9QHpyXfQ_j6keZidOvT-2I28ynm_sRLC0RmqKdPo_K7daMpAavT8tv0Zjrkj1NSfmSjzaRPQ2J7d1bo5A-jw25lBu2kv0NjuISnWZFK90L7RHavdwkDMw5hE__h69Ii2sRn2oW_pqLOZGO5lK72MruAVMjnv2bMy_2UECTW-9_MrpIaogE6yAt_VNulUfvGybmU3yMSqtice0FbpJO9zd_6RAphkb0PxaiU2rBW_4-I69KeZkP4T0t::" alt=""><figcaption></figcaption></figure>
 
 ### \&zoomType=fullscreen
 
-
-
-<figure><img src="https://cdn-08.imagin.studio/getImage?&#x26;customer=img-test&#x26;make=smart&#x26;modelFamily=fortwo&#x26;modelRange=fortwo&#x26;angle=05&#x26;zoomtype=fullscreen" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://cdn-08.imagin.studio/getImage?&#x26;customer=img-test&#x26;make=ford&#x26;modelFamily=f-250&#x26;modelRange=f-250-super-duty&#x26;angle=05&#x26;zoomtype=fullscreen" alt=""><figcaption></figcaption></figure>
+<figure><img src="https://cdn.imagin.studio/s/Iyeo9T9irCdWcpBZ7C5npF4vrVziYz_lWC2XRewnP7EGfolWpSc7qF4qhlz0_jdsX3KId-KsM69CKo0CpSf1p157tlA1Le3-UiTCXOwuP69tdpZY4iQL_i52wlPsLkiQUEm2BDLdsN6xfeoho5iso_gly1galOjW0XmWwQ-IjNP5ee4FS9zgzoB1jlljudzfuSGeLQ_dnKqJQcpAc8zg15Ut2jV_3Az5US2SU_rN6aVIddopW7y9n8Qgxnl7sJw66S3LZV_YmNjZYZYFU7WywIFQ::" alt=""><figcaption></figcaption></figure>
 
 ### \&zoomType=adaptive
 
-<figure><img src="https://cdn.imagin.studio/getImage?&#x26;customer=img-test&#x26;make=bmw&#x26;modelFamily=3&#x26;modelVariant=ca&#x26;modelYear=2021&#x26;modelrange=m3&#x26;transmission=0&#x26;bodySize=2&#x26;trim=m3&#x26;paintId=imagin-grey&#x26;angle=208" alt="" width="563"><figcaption></figcaption></figure>
-
-<figure><img src="https://cdn.imagin.studio/getImage?&#x26;customer=img-test&#x26;make=bmw&#x26;modelFamily=3&#x26;modelVariant=ca&#x26;modelYear=2021&#x26;modelrange=m3&#x26;transmission=0&#x26;bodySize=2&#x26;trim=m3&#x26;paintId=imagin-grey&#x26;angle=200" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="https://cdn.imagin.studio/s/VUllPBFpSR5BZYdO-zlws0l0ukv1Oijy-GCAUk91KKb7MJ5BsjAsv0k9kUvjeyC7YPGWfYPUwJLh9PZoVsjBIsCJsoUf6OijpRTPVS_s5KLh6YYFP9TM56V9h1UT7OTSHRXqWG6B7ILu5ZZ9_8Tw_SOkwwRGyLSKjZUmnVPU0I-lybJZF4C8ktwp0gU_5YCD5X3CcVOBwPbVHZYcL5C8i8lxhmkjgFCnpXHODRaRtfuIKYZ1B-Dhw5h-FJkn7QxmtXInOMPBHPaBFdpYA7jIi::" alt=""><figcaption></figcaption></figure>
